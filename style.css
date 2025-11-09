@@ -1,0 +1,586 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/* <weight>: Use a value from 400 to 900
+ <uniquifier>: Use a unique and descriptive class name
+
+*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+}
+
+/* Шрифты */
+
+.main-words {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500px;
+    font-style: normal;
+    font-size: 72px;
+}
+
+.btn {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 12px;
+    transition: opacity 0.3s;
+}
+
+.texthigh {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 14px;
+    letter-spacing: 2px;
+    color: #996830;
+}
+
+.navigation {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 14px;
+    transition: opacity 0.3s;
+}
+
+.our_medium,
+.service p,
+.our_projects p {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 1.8;
+
+    color: #565656;
+}
+
+.information p {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+
+    color: #565656;
+}
+
+.inf_2,
+.inf_4 {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 14px;
+
+    color: #2C2C2C;
+}
+
+.seconds-words {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    transition: opacity 0.3s;
+    color: #565656;
+}
+
+.our_high,
+.service_title,
+.col1_title {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #000;
+}
+
+.title_col1 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    color: #000;
+
+}
+
+.title_col1_m {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 60px;
+    color: #996830;
+}
+
+.service h5,
+.our_projects h3 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 36px;
+    color: #000;
+}
+
+.inf_1 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    color: #000;
+}
+
+.inf_3,
+.inf_5 {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 24px;
+    color: #996830;
+}
+
+.footer-text {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    color: #565656;
+}
+
+.footer-text .highlight {
+    color: #996830;
+}
+
+.right_connect .texthigh {
+    color: #848484;
+}
+
+.right_connect .small_line {
+    background-color: #848484;
+}
+
+
+/* Шапка страницы */
+
+.navigation:hover {
+    opacity: 0.8;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.site-header {
+    padding: 25px 0;
+}
+
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+
+
+}
+
+.container {
+    max-width: 1216px;
+    margin: 0 20px;
+    margin: 0 auto;
+}
+
+
+
+.navigation a {
+    color: #2C2C2C;
+    text-decoration: none;
+}
+
+
+
+.btn {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 159px;
+    height: 40px;
+
+    text-transform: uppercase;
+    background-color: #996830;
+    color: #ffffff;
+    text-decoration: none;
+
+
+}
+
+.menu-buttons {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Основная часть страницы */
+
+
+
+
+
+.Welcome-part {
+    text-align: center;
+    padding-top: 128px;
+}
+
+
+.main-words {
+    margin: 0;
+
+}
+
+.seconds-words {
+    width: 720px;
+    margin: 28px auto 0;
+}
+
+
+
+.awards {
+    padding-top: 110px;
+}
+
+.bedroom {
+    margin: 0;
+}
+
+.awards-fans {
+    margin: 0;
+}
+
+.awards img {
+    display: block;
+    width: 1400px;
+    margin: 0 auto;
+    
+}
+
+
+.small_line {
+    width: 64px;
+    height: 2px;
+    background-color: #996830;
+    border: none;
+    flex-shrink: 0;
+}
+
+.about_us {
+    position: relative;
+    padding-top: 130px;
+}
+
+.about_us .container {
+    display: flex;
+
+
+}
+
+.community {
+    padding-top: 160px;
+}
+
+.first_column {
+    width: 592px;
+
+}
+
+.second_column {
+    position: relative;
+    width: 624px;
+    height: 560px;
+    margin-top: 40px;
+}
+
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: max-content;
+    margin-left: 0;
+}
+
+
+.our_high {
+    text-indent: 15px;
+}
+
+.our_medium {
+    line-height: 1.8;
+}
+
+.community img {
+    display: block;
+    margin: 0 auto;
+}
+
+
+.image1 {
+    position: absolute;
+    top: 0;
+    left: 8px;
+}
+
+.image2 {
+    position: absolute;
+    top: 80px;
+    left: 304px;
+    right: 8px
+}
+
+.image3 {
+    position: absolute;
+    top: 115px;
+    left: 995px;
+}
+
+.long_line {
+    display: block;
+    height: 1px;
+    border: none;
+    margin-top: 80px;
+    background-color: #D9D9D9;
+    ;
+
+}
+
+/* Услуги */
+
+.service {
+    margin-top: 160px;
+}
+
+
+.small_line {
+    display: flex;
+
+}
+
+
+
+.card_1,
+.card_2,
+.card_3 {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    width: 384px;
+    height: 517px;
+    border: 1px solid #E5D7CB;
+    position: relative;
+    padding: 20px;
+}
+
+.card_1 img,
+.card_2 img,
+.card_3 img {
+    position: absolute;
+    left: 40px;
+    top: 40px;
+
+}
+
+.card_1 h5,
+.card_2 h5,
+.card_3 h5 {
+    max-width: 80%;
+    margin: 140px 30px 16px 0px;
+    text-align: left
+}
+
+.card_1 p,
+.card_2 p,
+.card_3 p {
+    line-height: 1.8;
+    max-width: 90%;
+    ;
+    margin-bottom: 40px;
+
+
+
+}
+
+.card_3 {
+
+    width: 384px;
+    height: 517px;
+    border: 1px solid #E5D7CB;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+}
+
+.service_title {
+    margin-top: 25px;
+    width: 950px;
+
+}
+
+.service-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 17px;
+    flex-wrap: wrap;
+}
+
+.service_header {
+    margin-bottom: 80px;
+}
+
+
+
+.our_projects {
+    margin-top: 230px;
+}
+
+.our_projects .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+
+
+/* Подвал сайта  */
+
+
+
+.information {
+    display: flex;
+    justify-content: space-between;
+    gap: 300px;
+    margin-top: 80px;
+    margin-bottom: 120px;
+
+
+}
+
+
+
+.title_col1_m {
+    margin-top: -30px;
+}
+
+.inf_col2 span {
+    display: block;
+}
+
+.inf_1 {
+    padding-top: 80px;
+}
+
+.inf_col2 {
+    margin-right: 80px;
+
+}
+
+.inf_col2_p {
+    margin-top: 8px;
+    margin-bottom: 32px;
+}
+
+.inf_3 {
+    margin-bottom: 10px;
+}
+
+.inf_4 {
+    margin-top: 32px;
+    margin-bottom: 8px;
+}
+
+
+
+.connect {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+
+}
+
+
+
+.right_connect {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.our_icons {
+    display: flex;
+    gap: 24px;
+    margin-left: 16px;
+    transform: scale(0.8);
+}
+
+
+.col1_title {
+    text-align: justify;
+    width: 600px;
+    margin-bottom: 96px;
+}
+
+.col1_prename {
+    margin-top: 24px;
+}
+
+.col1_descr {
+    margin-top: 16px;
+    margin-bottom: 96px;
+}
+
+.col2_name1 {
+    margin-top: 16px;
+}
+
+.col2_name1_descr1 {
+    margin-top: 16px;
+    margin-bottom: 80px;
+}
+
+.col2_name2 {
+    margin-top: 16px;
+}
+
+.col2_name1_descr2 {
+    margin-top: 16px;
+    margin-bottom: 120px;
+}
